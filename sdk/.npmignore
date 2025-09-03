@@ -1,0 +1,10 @@
+// .npmignore (create in both packages/types/ and packages/sdk/)
+*.ts
+!*.d.ts
+tsconfig.json
+src/
+.git
+.github
+node_modules
+*.tgz
+.DS_Store

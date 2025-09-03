@@ -1,0 +1,38 @@
+{
+  "name": "@peeka/sdk",
+  "version": "1.0.0",
+  "description": "Official SDK for building Peeka dashboard extensions",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "test": "echo \"No tests yet\"",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "peeka",
+    "extensions",
+    "sdk",
+    "typescript",
+    "dashboard"
+  ],
+  "author": "Team Peeka",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/P-E-E-K-A/peeka-sdk.git",
+    "directory": "sdk"
+  },
+  "dependencies": {
+    "@peeka/types": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

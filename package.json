@@ -1,0 +1,25 @@
+{
+  "name": "@peeka/sdk-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Peeka SDK workspace",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev": "npm run dev --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "clean": "rm -rf packages/*/dist",
+    "publish:all": "npm run build && npm publish --workspaces --access public"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/P-E-E-K-A/peeka-sdk.git"
+  },
+  "author": "Team Peeka",
+  "license": "MIT"
+}

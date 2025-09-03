@@ -1,0 +1,9 @@
+// .npmignore 
+!*.d.ts
+tsconfig.json
+src/
+.git
+.github
+node_modules
+*.tgz
+.DS_Store
