@@ -1,0 +1,13 @@
+# To publish a new version:
+# 1. Update version in package.json files
+npm version patch --workspaces  # or minor, major
+
+# 2. Push changes
+git add .
+git commit -m "Bump version to 1.0.1"
+git push
+
+# 3. Create GitHub release
+# Go to GitHub → Releases → Create new release
+# Tag: v1.0.1, Title: "v1.0.1", description of changes
+# This triggers automatic npm publishing!
